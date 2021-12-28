@@ -41,3 +41,12 @@ the algorithm return the node that has the closest farthest node.
 **results**
 
 ![TSP](https://github.com/inbalAviely/Ex3_munche/blob/main/TSP.jpg)
+
+The computer we used to run the code:
+Device name	DESKTOP-BRLR4HA
+Processor	Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz   1.50 GHz
+Installed RAM	16.0 GB (15.7 GB usable)
+Device ID	D52B8573-9E57-4442-9805-02A0E9661403
+Product ID	00325-96689-46592-AAOEM
+System type	64-bit operating system, x64-based processor
+Pen and touch	Pen and touch support with 10 touch points
