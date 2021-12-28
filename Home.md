@@ -36,8 +36,18 @@ the algorithm go over every node in the graph.
 for each node it go over al the other nodes in the graph and calculate the shortest path to each of them.
 and save the farthest node from the current node.
 the algorithm return the node that has the closest farthest node.
+
 **results**
 ### TSP
+
+the algorithm goes to the first node on the list.
+it goes over all its neighbors and find the closest one.
+it goes to the closest node that we didn't visit their edges and add their edge to the path and to a list of  the edges that we already visited there.
+and does the same thing there.
+if we visited all the edges of the node we delete the node from the path and move back one node in the path.
+the algorithm stop in one of two ways if it goes over all the edges or if it found a path.
+this is a greedy algorithm
+
 **results**
 
 ![TSP](https://github.com/inbalAviely/Ex3_munche/blob/main/TSP.jpg)
