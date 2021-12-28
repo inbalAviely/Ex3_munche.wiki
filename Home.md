@@ -16,6 +16,24 @@ this class has 3 properties.
 the first one is src.
 the second one is dest.
 the last one is w that represent the weight of the edge.
-## algorithams
+## algorithms
 ### shortest path
- 
+the algorithm create a priority queue and enter the src node to the queue.
+then he goes over every node in the queue.
+for each node he check all its neighbors.
+for each neighbor it calculate the distance of the curr node and the distance bitween them.
+and check if the neighbor dosent have a distance or if the distance is bigger then the cur distance.
+if it dose it replace the distance of the neighbor with cur distance and replace the path of neighbor with the path of the cur node plus the cur node.
+it add the neighbor to the priority queue.
+the algorithm end when the priority queue is empty.
+the algorithm return the distance and path of the dest node.
+
+**results**
+### center
+the algorithm go over every node in the graph.
+for each node it go over al the other nodes in the graph and calculate the shortest path to each of them.
+and save the farthest node from the current node.
+the algorithm return the node that has the closest farthest node.
+**results**
+### TSP
+**results**
