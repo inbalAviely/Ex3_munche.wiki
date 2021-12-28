@@ -29,6 +29,8 @@ the algorithm end when the priority queue is empty.
 the algorithm return the distance and path of the dest node.
 
 **results**
+
+![shortest path](https://github.com/inbalAviely/Ex3_munche/blob/main/SharedScreenshot.jpg)
 ### center
 the algorithm go over every node in the graph.
 for each node it go over al the other nodes in the graph and calculate the shortest path to each of them.
@@ -37,3 +39,5 @@ the algorithm return the node that has the closest farthest node.
 **results**
 ### TSP
 **results**
+
+![TSP](https://github.com/inbalAviely/Ex3_munche/blob/main/TSP.jpg)
