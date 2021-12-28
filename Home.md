@@ -30,7 +30,7 @@ the algorithm return the distance and path of the dest node.
 
 **results**
 
-![shortest path](https://github.com/inbalAviely/Ex3_munche/blob/main/SharedScreenshot.jpg)
+![shortest path](https://github.com/inbalAviely/Ex3_munche/blob/main/SP.jpg)
 ### center
 the algorithm go over every node in the graph.
 for each node it go over al the other nodes in the graph and calculate the shortest path to each of them.
@@ -38,6 +38,8 @@ and save the farthest node from the current node.
 the algorithm return the node that has the closest farthest node.
 
 **results**
+
+![center](https://github.com/inbalAviely/Ex3_munche/blob/main/center.jpg)
 ### TSP
 
 the algorithm goes to the first node on the list.
